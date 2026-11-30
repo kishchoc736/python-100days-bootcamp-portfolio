@@ -5,6 +5,6 @@ __pycache__/
 # Virtual environments
 .venv/
 
-# PyCharm settings for sub-projects opened on their own
+# PyCharm settings for sub-projects opened on their own, at any depth
 # (the course's top-level .idea is left alone)
-Day 16-100/*/.idea/
+Day 16-100/**/.idea/
